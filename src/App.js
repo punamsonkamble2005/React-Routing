@@ -7,6 +7,7 @@ import PlayerTask from "./route-params/PlayerTask";
 import ProductTask from "./route-params/ProductTask";
 import Estore from "./RoutingTask/Estore";
 import PStore from "./RoutingTask/PStore";
+import LazyLoading from "./lazy-loading/LazyLoading";
 
 // C:\Users\HP\Desktop\WORKSPACE\Reactjs\routing-demo\src\RoutingTask\Estore.js
 function App() {
@@ -19,7 +20,8 @@ function App() {
       {/* <ProductTask /> */}
       {/* <Estore /> */}
       {/* <Estore /> */}
-      <PStore />
+      {/* <PStore /> */}
+      <LazyLoading />
     </div>
   );
 }
