@@ -1,0 +1,176 @@
+[
+  {
+    "category": "Mobile",
+    "products": [
+      {
+        "id": 1,
+        "name": "iPhone 15",
+        "price": 65000,
+        "imageUrl": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400"
+      },
+      {
+        "id": 2,
+        "name": "Samsung Galaxy S24",
+        "price": 55000,
+        "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+      },
+      {
+        "id": 3,
+        "name": "Google Pixel 8",
+        "price": 45000,
+        "imageUrl": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400"
+      },
+      {
+        "id": 4,
+        "name": "OnePlus 12",
+        "price": 60000,
+        "imageUrl": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400"
+      }
+    ]
+  },
+  {
+    "category": "Laptop",
+    "products": [
+      {
+        "id": 5,
+        "name": "HP Laptop",
+        "price": 58000,
+        "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+      },
+      {
+        "id": 6,
+        "name": "Dell Inspiron",
+        "price": 62000,
+        "imageUrl": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400"
+      },
+      {
+        "id": 7,
+        "name": "MacBook Air",
+        "price": 95000,
+        "imageUrl": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+      },
+      {
+        "id": 8,
+        "name": "Lenovo ThinkPad",
+        "price": 70000,
+        "imageUrl": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=400"
+      }
+    ]
+  },
+  {
+    "category": "Accessories",
+    "products": [
+      {
+        "id": 9,
+        "name": "Boat Headphones",
+        "price": 1999,
+        "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+      },
+      {
+        "id": 10,
+        "name": "Sony Headphones",
+        "price": 4999,
+        "imageUrl": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=400"
+      },
+      {
+        "id": 11,
+        "name": "Wireless Earbuds",
+        "price": 2999,
+        "imageUrl": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400"
+      },
+      {
+        "id": 12,
+        "name": "Smart Watch",
+        "price": 3999,
+        "imageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+      }
+    ]
+  },
+  {
+    "category": "Electronics",
+    "products": [
+      {
+        "id": 13,
+        "name": "Samsung Smart TV",
+        "price": 45000,
+        "imageUrl": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400"
+      },
+      {
+        "id": 14,
+        "name": "LG Refrigerator",
+        "price": 32000,
+        "imageUrl": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400"
+      },
+      {
+        "id": 15,
+        "name": "Washing Machine",
+        "price": 28000,
+        "imageUrl": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=400"
+      },
+      {
+        "id": 16,
+        "name": "Microwave Oven",
+        "price": 12000,
+        "imageUrl": "https://images.unsplash.com/photo-1585659722983-3a675dabf23d?w=400"
+      }
+    ]
+  },
+  {
+    "category": "Fashion",
+    "products": [
+      {
+        "id": 17,
+        "name": "Nike Shoes",
+        "price": 3500,
+        "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+      },
+      {
+        "id": 18,
+        "name": "Adidas T-Shirt",
+        "price": 1500,
+        "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400"
+      },
+      {
+        "id": 19,
+        "name": "Denim Jacket",
+        "price": 2500,
+        "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400"
+      },
+      {
+        "id": 20,
+        "name": "Casual Shoes",
+        "price": 2200,
+        "imageUrl": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400"
+      }
+    ]
+  },
+  {
+    "category": "Furniture",
+    "products": [
+      {
+        "id": 21,
+        "name": "Wooden Chair",
+        "price": 2500,
+        "imageUrl": "https://images.unsplash.com/photo-1503602642458-232111445657?w=400"
+      },
+      {
+        "id": 22,
+        "name": "Study Table",
+        "price": 5000,
+        "imageUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400"
+      },
+      {
+        "id": 23,
+        "name": "Sofa",
+        "price": 15000,
+        "imageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400"
+      },
+      {
+        "id": 24,
+        "name": "Modern Bed",
+        "price": 25000,
+        "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1064 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "category": "Smartphones",
+      "products": [
+        {
+          "id": 101,
+          "title": "iPhone 16",
+          "brand": "Apple",
+          "price": 79999,
+          "desc": "Latest Apple smartphone with advanced camera.",
+          "image": "https://placehold.co/600x600?text=iPhone+16",
+          "thumbnail": "https://placehold.co/150x150?text=iPhone+16",
+          "rating": 4
+        },
+        {
+          "id": 102,
+          "title": "Galaxy S25",
+          "brand": "Samsung",
+          "price": 74999,
+          "desc": "Premium Android smartphone with AMOLED display.",
+          "image": "https://placehold.co/600x600?text=Galaxy+S25",
+          "thumbnail": "https://placehold.co/150x150?text=Galaxy+S25",
+          "rating": 3
+        },
+        {
+          "id": 103,
+          "title": "OnePlus 13",
+          "brand": "OnePlus",
+          "price": 69999,
+          "desc": "Powerful smartphone with fast charging.",
+          "image": "https://placehold.co/600x600?text=OnePlus+13",
+          "thumbnail": "https://placehold.co/150x150?text=OnePlus+13",
+          "rating": 4
+        },
+        {
+          "id": 104,
+          "title": "Pixel 9",
+          "brand": "Google",
+          "price": 59999,
+          "desc": "Google smartphone with excellent photography.",
+          "image": "https://placehold.co/600x600?text=Pixel+9",
+          "thumbnail": "https://placehold.co/150x150?text=Pixel+9",
+          "rating": 2
+        },
+        {
+          "id": 105,
+          "title": "Redmi Note 14",
+          "brand": "Xiaomi",
+          "price": 17999,
+          "desc": "Affordable smartphone with large display.",
+          "image": "https://placehold.co/600x600?text=Redmi+Note+14",
+          "thumbnail": "https://placehold.co/150x150?text=Redmi+Note+14",
+          "rating": 3
+        },
+        {
+          "id": 106,
+          "title": "Nothing Phone 3",
+          "brand": "Nothing",
+          "price": 42999,
+          "desc": "Modern smartphone with unique design.",
+          "image": "https://placehold.co/600x600?text=Nothing+Phone+3",
+          "thumbnail": "https://placehold.co/150x150?text=Nothing+Phone+3",
+          "rating": 4
+        },
+        {
+          "id": 107,
+          "title": "Vivo V50",
+          "brand": "Vivo",
+          "price": 34999,
+          "desc": "Stylish smartphone with portrait camera.",
+          "image": "https://placehold.co/600x600?text=Vivo+V50",
+          "thumbnail": "https://placehold.co/150x150?text=Vivo+V50",
+          "rating": 3
+        },
+        {
+          "id": 108,
+          "title": "Oppo Reno 13",
+          "brand": "Oppo",
+          "price": 37999,
+          "desc": "Smartphone with beautiful AMOLED display.",
+          "image": "https://placehold.co/600x600?text=Oppo+Reno+13",
+          "thumbnail": "https://placehold.co/150x150?text=Oppo+Reno+13",
+          "rating": 2
+        },
+        {
+          "id": 109,
+          "title": "Realme GT 7",
+          "brand": "Realme",
+          "price": 39999,
+          "desc": "High performance smartphone for gaming.",
+          "image": "https://placehold.co/600x600?text=Realme+GT+7",
+          "thumbnail": "https://placehold.co/150x150?text=Realme+GT+7",
+          "rating": 4
+        },
+        {
+          "id": 110,
+          "title": "Moto Edge 60",
+          "brand": "Motorola",
+          "price": 29999,
+          "desc": "Premium design with excellent battery life.",
+          "image": "https://placehold.co/600x600?text=Moto+Edge+60",
+          "thumbnail": "https://placehold.co/150x150?text=Moto+Edge+60",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Laptops",
+      "products": [
+        {
+          "id": 201,
+          "title": "MacBook Air M4",
+          "brand": "Apple",
+          "price": 99999,
+          "desc": "Lightweight laptop with Apple M4 processor.",
+          "image": "https://placehold.co/600x600?text=MacBook+Air",
+          "thumbnail": "https://placehold.co/150x150?text=MacBook+Air",
+          "rating": 4
+        },
+        {
+          "id": 202,
+          "title": "Inspiron 15",
+          "brand": "Dell",
+          "price": 55999,
+          "desc": "Everyday laptop for students and professionals.",
+          "image": "https://placehold.co/600x600?text=Dell+Inspiron",
+          "thumbnail": "https://placehold.co/150x150?text=Dell+Inspiron",
+          "rating": 3
+        },
+        {
+          "id": 203,
+          "title": "Pavilion 15",
+          "brand": "HP",
+          "price": 62999,
+          "desc": "Reliable laptop for office and education.",
+          "image": "https://placehold.co/600x600?text=HP+Pavilion",
+          "thumbnail": "https://placehold.co/150x150?text=HP+Pavilion",
+          "rating": 4
+        },
+        {
+          "id": 204,
+          "title": "Vivobook 16",
+          "brand": "Asus",
+          "price": 57999,
+          "desc": "Large screen laptop for multitasking.",
+          "image": "https://placehold.co/600x600?text=Asus+Vivobook",
+          "thumbnail": "https://placehold.co/150x150?text=Asus+Vivobook",
+          "rating": 2
+        },
+        {
+          "id": 205,
+          "title": "ThinkPad E14",
+          "brand": "Lenovo",
+          "price": 67999,
+          "desc": "Business laptop with comfortable keyboard.",
+          "image": "https://placehold.co/600x600?text=ThinkPad",
+          "thumbnail": "https://placehold.co/150x150?text=ThinkPad",
+          "rating": 3
+        },
+        {
+          "id": 206,
+          "title": "Galaxy Book4",
+          "brand": "Samsung",
+          "price": 74999,
+          "desc": "Slim laptop with premium display.",
+          "image": "https://placehold.co/600x600?text=Galaxy+Book",
+          "thumbnail": "https://placehold.co/150x150?text=Galaxy+Book",
+          "rating": 4
+        },
+        {
+          "id": 207,
+          "title": "Acer Aspire 5",
+          "brand": "Acer",
+          "price": 48999,
+          "desc": "Budget friendly laptop for daily work.",
+          "image": "https://placehold.co/600x600?text=Acer+Aspire",
+          "thumbnail": "https://placehold.co/150x150?text=Acer+Aspire",
+          "rating": 3
+        },
+        {
+          "id": 208,
+          "title": "MSI Thin 15",
+          "brand": "MSI",
+          "price": 72999,
+          "desc": "Gaming laptop with dedicated graphics.",
+          "image": "https://placehold.co/600x600?text=MSI+Thin",
+          "thumbnail": "https://placehold.co/150x150?text=MSI+Thin",
+          "rating": 2
+        },
+        {
+          "id": 209,
+          "title": "ROG Zephyrus",
+          "brand": "Asus",
+          "price": 149999,
+          "desc": "High performance gaming laptop.",
+          "image": "https://placehold.co/600x600?text=ROG+Zephyrus",
+          "thumbnail": "https://placehold.co/150x150?text=ROG+Zephyrus",
+          "rating": 4
+        },
+        {
+          "id": 210,
+          "title": "MacBook Pro M4",
+          "brand": "Apple",
+          "price": 169999,
+          "desc": "Professional laptop for development and editing.",
+          "image": "https://placehold.co/600x600?text=MacBook+Pro",
+          "thumbnail": "https://placehold.co/150x150?text=MacBook+Pro",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Headphones",
+      "products": [
+        {
+          "id": 301,
+          "title": "WH-1000XM5",
+          "brand": "Sony",
+          "price": 24999,
+          "desc": "Wireless headphones with noise cancellation.",
+          "image": "https://placehold.co/600x600?text=Sony+XM5",
+          "thumbnail": "https://placehold.co/150x150?text=Sony+XM5",
+          "rating": 4
+        },
+        {
+          "id": 302,
+          "title": "QuietComfort",
+          "brand": "Bose",
+          "price": 29999,
+          "desc": "Premium headphones with immersive sound.",
+          "image": "https://placehold.co/600x600?text=Bose+QC",
+          "thumbnail": "https://placehold.co/150x150?text=Bose+QC",
+          "rating": 3
+        },
+        {
+          "id": 303,
+          "title": "JBL Tune 770NC",
+          "brand": "JBL",
+          "price": 6999,
+          "desc": "Wireless headphones with deep bass.",
+          "image": "https://placehold.co/600x600?text=JBL+Tune",
+          "thumbnail": "https://placehold.co/150x150?text=JBL+Tune",
+          "rating": 4
+        },
+        {
+          "id": 304,
+          "title": "Crusher Evo",
+          "brand": "Skullcandy",
+          "price": 11999,
+          "desc": "Headphones with powerful bass.",
+          "image": "https://placehold.co/600x600?text=Crusher+Evo",
+          "thumbnail": "https://placehold.co/150x150?text=Crusher+Evo",
+          "rating": 2
+        },
+        {
+          "id": 305,
+          "title": "HD 450BT",
+          "brand": "Sennheiser",
+          "price": 9999,
+          "desc": "Wireless headphones with balanced audio.",
+          "image": "https://placehold.co/600x600?text=HD+450BT",
+          "thumbnail": "https://placehold.co/150x150?text=HD+450BT",
+          "rating": 3
+        },
+        {
+          "id": 306,
+          "title": "Hesh ANC",
+          "brand": "Skullcandy",
+          "price": 8999,
+          "desc": "Comfortable headphones with ANC.",
+          "image": "https://placehold.co/600x600?text=Hesh+ANC",
+          "thumbnail": "https://placehold.co/150x150?text=Hesh+ANC",
+          "rating": 4
+        },
+        {
+          "id": 307,
+          "title": "Soundcore Q20i",
+          "brand": "Anker",
+          "price": 4999,
+          "desc": "Affordable wireless noise cancelling headphones.",
+          "image": "https://placehold.co/600x600?text=Soundcore",
+          "thumbnail": "https://placehold.co/150x150?text=Soundcore",
+          "rating": 3
+        },
+        {
+          "id": 308,
+          "title": "Tune 520BT",
+          "brand": "JBL",
+          "price": 2999,
+          "desc": "Lightweight Bluetooth headphones.",
+          "image": "https://placehold.co/600x600?text=Tune+520BT",
+          "thumbnail": "https://placehold.co/150x150?text=Tune+520BT",
+          "rating": 2
+        },
+        {
+          "id": 309,
+          "title": "AirPods Max",
+          "brand": "Apple",
+          "price": 59999,
+          "desc": "Premium over-ear headphones.",
+          "image": "https://placehold.co/600x600?text=AirPods+Max",
+          "thumbnail": "https://placehold.co/150x150?text=AirPods+Max",
+          "rating": 4
+        },
+        {
+          "id": 310,
+          "title": "Major V",
+          "brand": "Marshall",
+          "price": 12999,
+          "desc": "Classic design with powerful sound.",
+          "image": "https://placehold.co/600x600?text=Marshall+Major",
+          "thumbnail": "https://placehold.co/150x150?text=Marshall+Major",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Smartwatches",
+      "products": [
+        {
+          "id": 401,
+          "title": "Apple Watch Series 10",
+          "brand": "Apple",
+          "price": 46999,
+          "desc": "Smartwatch with advanced fitness features.",
+          "image": "https://placehold.co/600x600?text=Apple+Watch",
+          "thumbnail": "https://placehold.co/150x150?text=Apple+Watch",
+          "rating": 4
+        },
+        {
+          "id": 402,
+          "title": "Galaxy Watch 7",
+          "brand": "Samsung",
+          "price": 29999,
+          "desc": "Smartwatch with health tracking.",
+          "image": "https://placehold.co/600x600?text=Galaxy+Watch",
+          "thumbnail": "https://placehold.co/150x150?text=Galaxy+Watch",
+          "rating": 3
+        },
+        {
+          "id": 403,
+          "title": "Watch GT 5",
+          "brand": "Huawei",
+          "price": 15999,
+          "desc": "Smartwatch with long battery life.",
+          "image": "https://placehold.co/600x600?text=Huawei+GT5",
+          "thumbnail": "https://placehold.co/150x150?text=Huawei+GT5",
+          "rating": 4
+        },
+        {
+          "id": 404,
+          "title": "Venu 3",
+          "brand": "Garmin",
+          "price": 41999,
+          "desc": "Fitness smartwatch for active users.",
+          "image": "https://placehold.co/600x600?text=Garmin+Venu",
+          "thumbnail": "https://placehold.co/150x150?text=Garmin+Venu",
+          "rating": 2
+        },
+        {
+          "id": 405,
+          "title": "CMF Watch Pro 2",
+          "brand": "Nothing",
+          "price": 4999,
+          "desc": "Stylish smartwatch with AMOLED screen.",
+          "image": "https://placehold.co/600x600?text=CMF+Watch",
+          "thumbnail": "https://placehold.co/150x150?text=CMF+Watch",
+          "rating": 3
+        },
+        {
+          "id": 406,
+          "title": "Amazfit GTR 4",
+          "brand": "Amazfit",
+          "price": 11999,
+          "desc": "Smartwatch with sports tracking.",
+          "image": "https://placehold.co/600x600?text=Amazfit+GTR",
+          "thumbnail": "https://placehold.co/150x150?text=Amazfit+GTR",
+          "rating": 4
+        },
+        {
+          "id": 407,
+          "title": "Noise ColorFit Pro 5",
+          "brand": "Noise",
+          "price": 3999,
+          "desc": "Budget smartwatch with fitness tracking.",
+          "image": "https://placehold.co/600x600?text=Noise+Watch",
+          "thumbnail": "https://placehold.co/150x150?text=Noise+Watch",
+          "rating": 3
+        },
+        {
+          "id": 408,
+          "title": "Wave Sigma 3",
+          "brand": "boAt",
+          "price": 2499,
+          "desc": "Smartwatch with multiple sports modes.",
+          "image": "https://placehold.co/600x600?text=Boat+Watch",
+          "thumbnail": "https://placehold.co/150x150?text=Boat+Watch",
+          "rating": 2
+        },
+        {
+          "id": 409,
+          "title": "Forerunner 165",
+          "brand": "Garmin",
+          "price": 24999,
+          "desc": "GPS smartwatch for runners.",
+          "image": "https://placehold.co/600x600?text=Forerunner",
+          "thumbnail": "https://placehold.co/150x150?text=Forerunner",
+          "rating": 4
+        },
+        {
+          "id": 410,
+          "title": "Fitbit Versa 4",
+          "brand": "Fitbit",
+          "price": 14999,
+          "desc": "Fitness smartwatch with activity tracking.",
+          "image": "https://placehold.co/600x600?text=Fitbit+Versa",
+          "thumbnail": "https://placehold.co/150x150?text=Fitbit+Versa",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Tablets",
+      "products": [
+        {
+          "id": 501,
+          "title": "iPad Air M3",
+          "brand": "Apple",
+          "price": 59999,
+          "desc": "Powerful tablet for work and entertainment.",
+          "image": "https://placehold.co/600x600?text=iPad+Air",
+          "thumbnail": "https://placehold.co/150x150?text=iPad+Air",
+          "rating": 4
+        },
+        {
+          "id": 502,
+          "title": "Galaxy Tab S10",
+          "brand": "Samsung",
+          "price": 79999,
+          "desc": "Premium Android tablet with AMOLED display.",
+          "image": "https://placehold.co/600x600?text=Galaxy+Tab",
+          "thumbnail": "https://placehold.co/150x150?text=Galaxy+Tab",
+          "rating": 3
+        },
+        {
+          "id": 503,
+          "title": "Redmi Pad Pro",
+          "brand": "Xiaomi",
+          "price": 24999,
+          "desc": "Large tablet for multimedia usage.",
+          "image": "https://placehold.co/600x600?text=Redmi+Pad",
+          "thumbnail": "https://placehold.co/150x150?text=Redmi+Pad",
+          "rating": 4
+        },
+        {
+          "id": 504,
+          "title": "OnePlus Pad 2",
+          "brand": "OnePlus",
+          "price": 39999,
+          "desc": "High performance tablet for productivity.",
+          "image": "https://placehold.co/600x600?text=OnePlus+Pad",
+          "thumbnail": "https://placehold.co/150x150?text=OnePlus+Pad",
+          "rating": 2
+        },
+        {
+          "id": 505,
+          "title": "Lenovo Tab P12",
+          "brand": "Lenovo",
+          "price": 26999,
+          "desc": "Tablet with large screen for studying.",
+          "image": "https://placehold.co/600x600?text=Lenovo+Tab",
+          "thumbnail": "https://placehold.co/150x150?text=Lenovo+Tab",
+          "rating": 3
+        },
+        {
+          "id": 506,
+          "title": "Nokia T21",
+          "brand": "Nokia",
+          "price": 17999,
+          "desc": "Affordable tablet for daily use.",
+          "image": "https://placehold.co/600x600?text=Nokia+T21",
+          "thumbnail": "https://placehold.co/150x150?text=Nokia+T21",
+          "rating": 4
+        },
+        {
+          "id": 507,
+          "title": "Honor Pad 9",
+          "brand": "Honor",
+          "price": 22999,
+          "desc": "Tablet with immersive entertainment display.",
+          "image": "https://placehold.co/600x600?text=Honor+Pad",
+          "thumbnail": "https://placehold.co/150x150?text=Honor+Pad",
+          "rating": 3
+        },
+        {
+          "id": 508,
+          "title": "iPad Mini",
+          "brand": "Apple",
+          "price": 49999,
+          "desc": "Compact tablet with powerful performance.",
+          "image": "https://placehold.co/600x600?text=iPad+Mini",
+          "thumbnail": "https://placehold.co/150x150?text=iPad+Mini",
+          "rating": 2
+        },
+        {
+          "id": 509,
+          "title": "MatePad 11",
+          "brand": "Huawei",
+          "price": 29999,
+          "desc": "Tablet for entertainment and productivity.",
+          "image": "https://placehold.co/600x600?text=MatePad",
+          "thumbnail": "https://placehold.co/150x150?text=MatePad",
+          "rating": 4
+        },
+        {
+          "id": 510,
+          "title": "Tab M11",
+          "brand": "Lenovo",
+          "price": 15999,
+          "desc": "Student friendly tablet with stylus support.",
+          "image": "https://placehold.co/600x600?text=Tab+M11",
+          "thumbnail": "https://placehold.co/150x150?text=Tab+M11",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Televisions",
+      "products": [
+        {
+          "id": 601,
+          "title": "Bravia 3 55 inch",
+          "brand": "Sony",
+          "price": 74999,
+          "desc": "4K smart television with vivid colours.",
+          "image": "https://placehold.co/600x600?text=Sony+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Sony+TV",
+          "rating": 4
+        },
+        {
+          "id": 602,
+          "title": "Crystal 4K 55 inch",
+          "brand": "Samsung",
+          "price": 52999,
+          "desc": "4K television with smart features.",
+          "image": "https://placehold.co/600x600?text=Samsung+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Samsung+TV",
+          "rating": 3
+        },
+        {
+          "id": 603,
+          "title": "OLED C4 55 inch",
+          "brand": "LG",
+          "price": 119999,
+          "desc": "OLED television with excellent contrast.",
+          "image": "https://placehold.co/600x600?text=LG+OLED",
+          "thumbnail": "https://placehold.co/150x150?text=LG+OLED",
+          "rating": 4
+        },
+        {
+          "id": 604,
+          "title": "QLED Pro 50 inch",
+          "brand": "TCL",
+          "price": 39999,
+          "desc": "QLED smart TV with 4K resolution.",
+          "image": "https://placehold.co/600x600?text=TCL+QLED",
+          "thumbnail": "https://placehold.co/150x150?text=TCL+QLED",
+          "rating": 2
+        },
+        {
+          "id": 605,
+          "title": "Acer Advanced 43 inch",
+          "brand": "Acer",
+          "price": 27999,
+          "desc": "Smart television for home entertainment.",
+          "image": "https://placehold.co/600x600?text=Acer+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Acer+TV",
+          "rating": 3
+        },
+        {
+          "id": 606,
+          "title": "Xiaomi X Pro 55 inch",
+          "brand": "Xiaomi",
+          "price": 44999,
+          "desc": "4K smart TV with Dolby Vision.",
+          "image": "https://placehold.co/600x600?text=Xiaomi+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Xiaomi+TV",
+          "rating": 4
+        },
+        {
+          "id": 607,
+          "title": "Vu Masterpiece 55 inch",
+          "brand": "Vu",
+          "price": 49999,
+          "desc": "Large screen television with rich audio.",
+          "image": "https://placehold.co/600x600?text=Vu+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Vu+TV",
+          "rating": 3
+        },
+        {
+          "id": 608,
+          "title": "OnePlus Q2 Pro",
+          "brand": "OnePlus",
+          "price": 64999,
+          "desc": "Premium QLED smart television.",
+          "image": "https://placehold.co/600x600?text=OnePlus+TV",
+          "thumbnail": "https://placehold.co/150x150?text=OnePlus+TV",
+          "rating": 2
+        },
+        {
+          "id": 609,
+          "title": "Hisense U7N",
+          "brand": "Hisense",
+          "price": 57999,
+          "desc": "4K television with high refresh rate.",
+          "image": "https://placehold.co/600x600?text=Hisense+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Hisense+TV",
+          "rating": 4
+        },
+        {
+          "id": 610,
+          "title": "Panasonic MX850",
+          "brand": "Panasonic",
+          "price": 62999,
+          "desc": "Smart LED television for home use.",
+          "image": "https://placehold.co/600x600?text=Panasonic+TV",
+          "thumbnail": "https://placehold.co/150x150?text=Panasonic+TV",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category": "Cameras",
+      "products": [
+        {
+          "id": 701,
+          "title": "EOS R50",
+          "brand": "Canon",
+          "price": 69999,
+          "desc": "Mirrorless camera for photography beginners.",
+          "image": "https://placehold.co/600x600?text=Canon+R50",
+          "thumbnail": "https://placehold.co/150x150?text=Canon+R50",
+          "rating": 4
+        },
+        {
+          "id": 702,
+          "title": "Alpha A6400",
+          "brand": "Sony",
+          "price": 79999,
+          "desc": "Mirrorless camera with fast autofocus.",
+          "image": "https://placehold.co/600x600?text=Sony+A6400",
+          "thumbnail": "https://placehold.co/150x150?text=Sony+A6400",
+          "rating": 3
+        },
+        {
+          "id": 703,
+          "title": "Z50",
+          "brand": "Nikon",
+          "price": 74999,
+          "desc": "Compact mirrorless camera for creators.",
+          "image": "https://placehold.co/600x600?text=Nikon+Z50",
+          "thumbnail": "https://placehold.co/150x150?text=Nikon+Z50",
+          "rating": 4
+        },
+        {
+          "id": 704,
+          "title": "X-S20",
+          "brand": "Fujifilm",
+          "price": 129999,
+          "desc": "Camera for professional photography.",
+          "image": "https://placehold.co/600x600?text=Fujifilm+XS20",
+          "thumbnail": "https://placehold.co/150x150?text=Fujifilm+XS20",
+          "rating": 2
+        },
+        {
+          "id": 705,
+          "title": "Hero 13 Black",
+          "brand": "GoPro",
+          "price": 39999,
+          "desc": "Action camera for outdoor adventures.",
+          "image": "https://placehold.co/600x600?text=GoPro+13",
+          "thumbnail": "https://placehold.co/150x150?text=GoPro+13",
+          "rating": 3
+        },
+        {
+          "id": 706,
+          "title": "Pocket 3",
+          "brand": "DJI",
+          "price": 51999,
+          "desc": "Compact handheld camera for video creators.",
+          "image": "https://placehold.co/600x600?text=DJI+Pocket",
+          "thumbnail": "https://placehold.co/150x150?text=DJI+Pocket",
+          "rating": 4
+        },
+        {
+          "id": 707,
+          "title": "ZV-E10",
+          "brand": "Sony",
+          "price": 59999,
+          "desc": "Vlogging camera with interchangeable lenses.",
+          "image": "https://placehold.co/600x600?text=Sony+ZVE10",
+          "thumbnail": "https://placehold.co/150x150?text=Sony+ZVE10",
+          "rating": 3
+        },
+        {
+          "id": 708,
+          "title": "EOS R10",
+          "brand": "Canon",
+          "price": 89999,
+          "desc": "Mirrorless camera for advanced photography.",
+          "image": "https://placehold.co/600x600?text=Canon+R10",
+          "thumbnail": "https://placehold.co/150x150?text=Canon+R10",
+          "rating": 2
+        },
+        {
+          "id": 709,
+          "title": "Instax Mini 12",
+          "brand": "Fujifilm",
+          "price": 6999,
+          "desc": "Instant camera for memorable photos.",
+          "image": "https://placehold.co/600x600?text=Instax+Mini",
+          "thumbnail": "https://placehold.co/150x150?text=Instax+Mini",
+          "rating": 4
+        },
+        {
+          "id": 710,
+          "title": "OM-5",
+          "brand": "Olympus",
+          "price": 99999,
+          "desc": "Compact camera for travel photography.",
+          "image": "https://placehold.co/600x600?text=Olympus+OM5",
+          "thumbnail": "https://placehold.co/150x150?text=Olympus+OM5",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category": "Gaming Consoles",
+      "products": [
+        {
+          "id": 801,
+          "title": "PlayStation 5 Slim",
+          "brand": "Sony",
+          "price": 54999,
+          "desc": "Next generation gaming console.",
+          "image": "https://placehold.co/600x600?text=PS5",
+          "thumbnail": "https://placehold.co/150x150?text=PS5",
+          "rating": 4
+        },
+        {
+          "id": 802,
+          "title": "Xbox Series X",
+          "brand": "Microsoft",
+          "price": 52999,
+          "desc": "Powerful console for 4K gaming.",
+          "image": "https://placehold.co/600x600?text=Xbox+Series+X",
+          "thumbnail": "https://placehold.co/150x150?text=Xbox+Series+X",
+          "rating": 3
+        },
+        {
+          "id": 803,
+          "title": "Nintendo Switch OLED",
+          "brand": "Nintendo",
+          "price": 32999,
+          "desc": "Portable gaming console with OLED screen.",
+          "image": "https://placehold.co/600x600?text=Switch+OLED",
+          "thumbnail": "https://placehold.co/150x150?text=Switch+OLED",
+          "rating": 4
+        },
+        {
+          "id": 804,
+          "title": "PlayStation 5 Pro",
+          "brand": "Sony",
+          "price": 69999,
+          "desc": "Enhanced console for high quality gaming.",
+          "image": "https://placehold.co/600x600?text=PS5+Pro",
+          "thumbnail": "https://placehold.co/150x150?text=PS5+Pro",
+          "rating": 2
+        },
+        {
+          "id": 805,
+          "title": "Xbox Series S",
+          "brand": "Microsoft",
+          "price": 34999,
+          "desc": "Compact digital gaming console.",
+          "image": "https://placehold.co/600x600?text=Xbox+Series+S",
+          "thumbnail": "https://placehold.co/150x150?text=Xbox+Series+S",
+          "rating": 3
+        },
+        {
+          "id": 806,
+          "title": "Nintendo Switch Lite",
+          "brand": "Nintendo",
+          "price": 18999,
+          "desc": "Handheld gaming console.",
+          "image": "https://placehold.co/600x600?text=Switch+Lite",
+          "thumbnail": "https://placehold.co/150x150?text=Switch+Lite",
+          "rating": 4
+        },
+        {
+          "id": 807,
+          "title": "Steam Deck OLED",
+          "brand": "Valve",
+          "price": 64999,
+          "desc": "Portable PC gaming device.",
+          "image": "https://placehold.co/600x600?text=Steam+Deck",
+          "thumbnail": "https://placehold.co/150x150?text=Steam+Deck",
+          "rating": 3
+        },
+        {
+          "id": 808,
+          "title": "ROG Ally",
+          "brand": "Asus",
+          "price": 69999,
+          "desc": "Handheld Windows gaming device.",
+          "image": "https://placehold.co/600x600?text=ROG+Ally",
+          "thumbnail": "https://placehold.co/150x150?text=ROG+Ally",
+          "rating": 2
+        },
+        {
+          "id": 809,
+          "title": "Legion Go",
+          "brand": "Lenovo",
+          "price": 79999,
+          "desc": "Portable gaming device with large display.",
+          "image": "https://placehold.co/600x600?text=Legion+Go",
+          "thumbnail": "https://placehold.co/150x150?text=Legion+Go",
+          "rating": 4
+        },
+        {
+          "id": 810,
+          "title": "PlayStation 4 Slim",
+          "brand": "Sony",
+          "price": 24999,
+          "desc": "Popular home gaming console.",
+          "image": "https://placehold.co/600x600?text=PS4+Slim",
+          "thumbnail": "https://placehold.co/150x150?text=PS4+Slim",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category": "Shoes",
+      "products": [
+        {
+          "id": 901,
+          "title": "Air Max 270",
+          "brand": "Nike",
+          "price": 12999,
+          "desc": "Comfortable sneakers for everyday use.",
+          "image": "https://placehold.co/600x600?text=Air+Max",
+          "thumbnail": "https://placehold.co/150x150?text=Air+Max",
+          "rating": 4
+        },
+        {
+          "id": 902,
+          "title": "Ultraboost 5",
+          "brand": "Adidas",
+          "price": 14999,
+          "desc": "Running shoes with responsive cushioning.",
+          "image": "https://placehold.co/600x600?text=Ultraboost",
+          "thumbnail": "https://placehold.co/150x150?text=Ultraboost",
+          "rating": 3
+        },
+        {
+          "id": 903,
+          "title": "574 Classic",
+          "brand": "New Balance",
+          "price": 8999,
+          "desc": "Classic sneakers with comfortable fit.",
+          "image": "https://placehold.co/600x600?text=NB+574",
+          "thumbnail": "https://placehold.co/150x150?text=NB+574",
+          "rating": 4
+        },
+        {
+          "id": 904,
+          "title": "Chuck Taylor",
+          "brand": "Converse",
+          "price": 4999,
+          "desc": "Classic casual canvas shoes.",
+          "image": "https://placehold.co/600x600?text=Converse",
+          "thumbnail": "https://placehold.co/150x150?text=Converse",
+          "rating": 2
+        },
+        {
+          "id": 905,
+          "title": "Classic Leather",
+          "brand": "Reebok",
+          "price": 5999,
+          "desc": "Stylish leather casual sneakers.",
+          "image": "https://placehold.co/600x600?text=Reebok",
+          "thumbnail": "https://placehold.co/150x150?text=Reebok",
+          "rating": 3
+        },
+        {
+          "id": 906,
+          "title": "Gel Kayano 31",
+          "brand": "Asics",
+          "price": 13999,
+          "desc": "Running shoes with stability support.",
+          "image": "https://placehold.co/600x600?text=Asics+Gel",
+          "thumbnail": "https://placehold.co/150x150?text=Asics+Gel",
+          "rating": 4
+        },
+        {
+          "id": 907,
+          "title": "RS-X",
+          "brand": "Puma",
+          "price": 7999,
+          "desc": "Modern sneakers with bold design.",
+          "image": "https://placehold.co/600x600?text=Puma+RSX",
+          "thumbnail": "https://placehold.co/150x150?text=Puma+RSX",
+          "rating": 3
+        },
+        {
+          "id": 908,
+          "title": "Air Force 1",
+          "brand": "Nike",
+          "price": 9999,
+          "desc": "Iconic casual sneakers.",
+          "image": "https://placehold.co/600x600?text=Air+Force",
+          "thumbnail": "https://placehold.co/150x150?text=Air+Force",
+          "rating": 2
+        },
+        {
+          "id": 909,
+          "title": "Stan Smith",
+          "brand": "Adidas",
+          "price": 6999,
+          "desc": "Minimal white casual sneakers.",
+          "image": "https://placehold.co/600x600?text=Stan+Smith",
+          "thumbnail": "https://placehold.co/150x150?text=Stan+Smith",
+          "rating": 4
+        },
+        {
+          "id": 910,
+          "title": "Fresh Foam 1080",
+          "brand": "New Balance",
+          "price": 15999,
+          "desc": "Premium running shoes for daily training.",
+          "image": "https://placehold.co/600x600?text=Fresh+Foam",
+          "thumbnail": "https://placehold.co/150x150?text=Fresh+Foam",
+          "rating": 3
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category": "Home Appliances",
+      "products": [
+        {
+          "id": 1001,
+          "title": "Double Door Refrigerator",
+          "brand": "LG",
+          "price": 34999,
+          "desc": "Energy efficient refrigerator for home.",
+          "image": "https://placehold.co/600x600?text=Refrigerator",
+          "thumbnail": "https://placehold.co/150x150?text=Refrigerator",
+          "rating": 4
+        },
+        {
+          "id": 1002,
+          "title": "Front Load Washing Machine",
+          "brand": "Samsung",
+          "price": 42999,
+          "desc": "Automatic washing machine with multiple modes.",
+          "image": "https://placehold.co/600x600?text=Washing+Machine",
+          "thumbnail": "https://placehold.co/150x150?text=Washing+Machine",
+          "rating": 3
+        },
+        {
+          "id": 1003,
+          "title": "Air Conditioner 1.5 Ton",
+          "brand": "Daikin",
+          "price": 39999,
+          "desc": "Inverter AC for comfortable cooling.",
+          "image": "https://placehold.co/600x600?text=Air+Conditioner",
+          "thumbnail": "https://placehold.co/150x150?text=Air+Conditioner",
+          "rating": 4
+        },
+        {
+          "id": 1004,
+          "title": "Microwave Oven",
+          "brand": "IFB",
+          "price": 12999,
+          "desc": "Microwave oven for quick cooking.",
+          "image": "https://placehold.co/600x600?text=Microwave",
+          "thumbnail": "https://placehold.co/150x150?text=Microwave",
+          "rating": 2
+        },
+        {
+          "id": 1005,
+          "title": "Air Fryer",
+          "brand": "Philips",
+          "price": 9999,
+          "desc": "Air fryer for convenient cooking.",
+          "image": "https://placehold.co/600x600?text=Air+Fryer",
+          "thumbnail": "https://placehold.co/150x150?text=Air+Fryer",
+          "rating": 3
+        },
+        {
+          "id": 1006,
+          "title": "Mixer Grinder",
+          "brand": "Preethi",
+          "price": 4999,
+          "desc": "Powerful mixer grinder for kitchen use.",
+          "image": "https://placehold.co/600x600?text=Mixer+Grinder",
+          "thumbnail": "https://placehold.co/150x150?text=Mixer+Grinder",
+          "rating": 4
+        },
+        {
+          "id": 1007,
+          "title": "Robot Vacuum Cleaner",
+          "brand": "Eureka Forbes",
+          "price": 19999,
+          "desc": "Automatic floor cleaning device.",
+          "image": "https://placehold.co/600x600?text=Robot+Vacuum",
+          "thumbnail": "https://placehold.co/150x150?text=Robot+Vacuum",
+          "rating": 3
+        },
+        {
+          "id": 1008,
+          "title": "Water Purifier",
+          "brand": "Kent",
+          "price": 15999,
+          "desc": "Water purifier with multi-stage filtration.",
+          "image": "https://placehold.co/600x600?text=Water+Purifier",
+          "thumbnail": "https://placehold.co/150x150?text=Water+Purifier",
+          "rating": 2
+        },
+        {
+          "id": 1009,
+          "title": "Electric Kettle",
+          "brand": "Prestige",
+          "price": 1499,
+          "desc": "Electric kettle for boiling water quickly.",
+          "image": "https://placehold.co/600x600?text=Electric+Kettle",
+          "thumbnail": "https://placehold.co/150x150?text=Electric+Kettle",
+          "rating": 4
+        },
+        {
+          "id": 1010,
+          "title": "Room Air Cooler",
+          "brand": "Bajaj",
+          "price": 8999,
+          "desc": "Air cooler for home and office.",
+          "image": "https://placehold.co/600x600?text=Air+Cooler",
+          "thumbnail": "https://placehold.co/150x150?text=Air+Cooler",
+          "rating": 3
+        }
+      ]
+    }
+  ]
+}

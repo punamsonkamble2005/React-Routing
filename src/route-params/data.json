@@ -1,0 +1,167 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Mobile"
+    },
+    {
+      "id": 2,
+      "name": "Laptop"
+    },
+    {
+      "id": 3,
+      "name": "Tablet"
+    },
+    {
+      "id": 4,
+      "name": "Watch"
+    },
+    {
+      "id": 5,
+      "name": "Earbuds"
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Galaxy S25",
+      "brand": "Samsung",
+      "category": "Mobile",
+      "price": 79999
+    },
+    {
+      "id": 2,
+      "name": "Galaxy S24",
+      "brand": "Samsung",
+      "category": "Mobile",
+      "price": 64999
+    },
+    {
+      "id": 3,
+      "name": "iPhone 16",
+      "brand": "Apple",
+      "category": "Mobile",
+      "price": 69999
+    },
+    {
+      "id": 4,
+      "name": "iPhone 16 Pro",
+      "brand": "Apple",
+      "category": "Mobile",
+      "price": 119999
+    },
+    {
+      "id": 5,
+      "name": "MacBook Air M4",
+      "brand": "Apple",
+      "category": "Laptop",
+      "price": 99999
+    },
+    {
+      "id": 6,
+      "name": "MacBook Pro M4",
+      "brand": "Apple",
+      "category": "Laptop",
+      "price": 169999
+    },
+    {
+      "id": 7,
+      "name": "Galaxy Book 4",
+      "brand": "Samsung",
+      "category": "Laptop",
+      "price": 65999
+    },
+    {
+      "id": 8,
+      "name": "Galaxy Book 4 Pro",
+      "brand": "Samsung",
+      "category": "Laptop",
+      "price": 119999
+    },
+    {
+      "id": 9,
+      "name": "iPad Air",
+      "brand": "Apple",
+      "category": "Tablet",
+      "price": 59999
+    },
+    {
+      "id": 10,
+      "name": "iPad Pro",
+      "brand": "Apple",
+      "category": "Tablet",
+      "price": 99999
+    },
+    {
+      "id": 11,
+      "name": "Galaxy Tab S10",
+      "brand": "Samsung",
+      "category": "Tablet",
+      "price": 69999
+    },
+    {
+      "id": 12,
+      "name": "Galaxy Tab A9",
+      "brand": "Samsung",
+      "category": "Tablet",
+      "price": 15999
+    },
+    {
+      "id": 13,
+      "name": "Apple Watch Series 10",
+      "brand": "Apple",
+      "category": "Watch",
+      "price": 46999
+    },
+    {
+      "id": 14,
+      "name": "Apple Watch Ultra 2",
+      "brand": "Apple",
+      "category": "Watch",
+      "price": 89999
+    },
+    {
+      "id": 15,
+      "name": "Galaxy Watch 7",
+      "brand": "Samsung",
+      "category": "Watch",
+      "price": 29999
+    },
+    {
+      "id": 16,
+      "name": "Galaxy Watch Ultra",
+      "brand": "Samsung",
+      "category": "Watch",
+      "price": 59999
+    },
+    {
+      "id": 17,
+      "name": "AirPods 4",
+      "brand": "Apple",
+      "category": "Earbuds",
+      "price": 12999
+    },
+    {
+      "id": 18,
+      "name": "AirPods Pro 2",
+      "brand": "Apple",
+      "category": "Earbuds",
+      "price": 24999
+    },
+    {
+      "id": 19,
+      "name": "Galaxy Buds 3",
+      "brand": "Samsung",
+      "category": "Earbuds",
+      "price": 12999
+    },
+    {
+      "id": 20,
+      "name": "Galaxy Buds 3 Pro",
+      "brand": "Samsung",
+      "category": "Earbuds",
+      "price": 17999
+    }
+  ]
+}

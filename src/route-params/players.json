@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "age": 37,
+    "gender": "Male",
+    "state": "Delhi",
+    "role": "Batsman",
+    "avatarUrl": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "age": 39,
+    "gender": "Male",
+    "state": "Maharashtra",
+    "role": "Batsman",
+    "avatarUrl": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "id": 3,
+    "name": "MS Dhoni",
+    "age": 45,
+    "gender": "Male",
+    "state": "Jharkhand",
+    "role": "Wicket Keeper",
+    "avatarUrl": "https://i.pravatar.cc/150?img=13"
+  },
+  {
+    "id": 4,
+    "name": "Hardik Pandya",
+    "age": 32,
+    "gender": "Male",
+    "state": "Gujarat",
+    "role": "All Rounder",
+    "avatarUrl": "https://i.pravatar.cc/150?img=14"
+  },
+  {
+    "id": 5,
+    "name": "Jasprit Bumrah",
+    "age": 32,
+    "gender": "Male",
+    "state": "Gujarat",
+    "role": "Bowler",
+    "avatarUrl": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "id": 6,
+    "name": "KL Rahul",
+    "age": 34,
+    "gender": "Male",
+    "state": "Karnataka",
+    "role": "Wicket Keeper",
+    "avatarUrl": "https://i.pravatar.cc/150?img=16"
+  },
+  {
+    "id": 7,
+    "name": "Shubman Gill",
+    "age": 26,
+    "gender": "Male",
+    "state": "Punjab",
+    "role": "Batsman",
+    "avatarUrl": "https://i.pravatar.cc/150?img=17"
+  },
+  {
+    "id": 8,
+    "name": "Ravindra Jadeja",
+    "age": 37,
+    "gender": "Male",
+    "state": "Gujarat",
+    "role": "All Rounder",
+    "avatarUrl": "https://i.pravatar.cc/150?img=18"
+  },
+  {
+    "id": 9,
+    "name": "Smriti Mandhana",
+    "age": 29,
+    "gender": "Female",
+    "state": "Maharashtra",
+    "role": "Batsman",
+    "avatarUrl": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "id": 10,
+    "name": "Harmanpreet Kaur",
+    "age": 37,
+    "gender": "Female",
+    "state": "Punjab",
+    "role": "All Rounder",
+    "avatarUrl": "https://i.pravatar.cc/150?img=48"
+  },
+  {
+    "id": 11,
+    "name": "Shafali Verma",
+    "age": 22,
+    "gender": "Female",
+    "state": "Haryana",
+    "role": "Batsman",
+    "avatarUrl": "https://i.pravatar.cc/150?img=49"
+  },
+  {
+    "id": 12,
+    "name": "Deepti Sharma",
+    "age": 28,
+    "gender": "Female",
+    "state": "Uttar Pradesh",
+    "role": "All Rounder",
+    "avatarUrl": "https://i.pravatar.cc/150?img=50"
+  }
+]

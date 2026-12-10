@@ -1,0 +1,268 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "category": "India",
+      "players": [
+        {
+          "id": 101,
+          "name": "Virat Kohli",
+          "team": "India",
+          "age": 37,
+          "role": "Batsman",
+          "price": 150000,
+          "desc": "Right handed top order batsman.",
+          "image": "https://placehold.co/600x600?text=Virat+Kohli",
+          "thumbnail": "https://placehold.co/150x150?text=Virat",
+          "rating": 5
+        },
+        {
+          "id": 102,
+          "name": "Rohit Sharma",
+          "team": "India",
+          "age": 39,
+          "role": "Batsman",
+          "price": 140000,
+          "desc": "Indian opening batsman.",
+          "image": "https://placehold.co/600x600?text=Rohit+Sharma",
+          "thumbnail": "https://placehold.co/150x150?text=Rohit",
+          "rating": 4
+        },
+        {
+          "id": 103,
+          "name": "Jasprit Bumrah",
+          "team": "India",
+          "age": 32,
+          "role": "Bowler",
+          "price": 130000,
+          "desc": "Fast bowler known for accurate yorkers.",
+          "image": "https://placehold.co/600x600?text=Jasprit+Bumrah",
+          "thumbnail": "https://placehold.co/150x150?text=Bumrah",
+          "rating": 5
+        },
+        {
+          "id": 104,
+          "name": "Hardik Pandya",
+          "team": "India",
+          "age": 32,
+          "role": "All Rounder",
+          "price": 120000,
+          "desc": "Powerful batsman and medium fast bowler.",
+          "image": "https://placehold.co/600x600?text=Hardik+Pandya",
+          "thumbnail": "https://placehold.co/150x150?text=Hardik",
+          "rating": 4
+        },
+        {
+          "id": 105,
+          "name": "MS Dhoni",
+          "team": "India",
+          "age": 45,
+          "role": "Wicket Keeper",
+          "price": 110000,
+          "desc": "Former Indian captain and wicket keeper.",
+          "image": "https://placehold.co/600x600?text=MS+Dhoni",
+          "thumbnail": "https://placehold.co/150x150?text=Dhoni",
+          "rating": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Australia",
+      "players": [
+        {
+          "id": 201,
+          "name": "Pat Cummins",
+          "team": "Australia",
+          "age": 33,
+          "role": "Bowler",
+          "price": 125000,
+          "desc": "Australian fast bowler and captain.",
+          "image": "https://placehold.co/600x600?text=Pat+Cummins",
+          "thumbnail": "https://placehold.co/150x150?text=Cummins",
+          "rating": 5
+        },
+        {
+          "id": 202,
+          "name": "Steve Smith",
+          "team": "Australia",
+          "age": 37,
+          "role": "Batsman",
+          "price": 115000,
+          "desc": "Experienced Australian batsman.",
+          "image": "https://placehold.co/600x600?text=Steve+Smith",
+          "thumbnail": "https://placehold.co/150x150?text=Smith",
+          "rating": 4
+        },
+        {
+          "id": 203,
+          "name": "David Warner",
+          "team": "Australia",
+          "age": 40,
+          "role": "Batsman",
+          "price": 105000,
+          "desc": "Aggressive opening batsman.",
+          "image": "https://placehold.co/600x600?text=David+Warner",
+          "thumbnail": "https://placehold.co/150x150?text=Warner",
+          "rating": 4
+        },
+        {
+          "id": 204,
+          "name": "Glenn Maxwell",
+          "team": "Australia",
+          "age": 38,
+          "role": "All Rounder",
+          "price": 100000,
+          "desc": "Explosive middle order batsman.",
+          "image": "https://placehold.co/600x600?text=Glenn+Maxwell",
+          "thumbnail": "https://placehold.co/150x150?text=Maxwell",
+          "rating": 5
+        },
+        {
+          "id": 205,
+          "name": "Mitchell Starc",
+          "team": "Australia",
+          "age": 36,
+          "role": "Bowler",
+          "price": 110000,
+          "desc": "Left arm fast bowler.",
+          "image": "https://placehold.co/600x600?text=Mitchell+Starc",
+          "thumbnail": "https://placehold.co/150x150?text=Starc",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "England",
+      "players": [
+        {
+          "id": 301,
+          "name": "Joe Root",
+          "team": "England",
+          "age": 35,
+          "role": "Batsman",
+          "price": 115000,
+          "desc": "Technically strong English batsman.",
+          "image": "https://placehold.co/600x600?text=Joe+Root",
+          "thumbnail": "https://placehold.co/150x150?text=Root",
+          "rating": 5
+        },
+        {
+          "id": 302,
+          "name": "Jos Buttler",
+          "team": "England",
+          "age": 36,
+          "role": "Wicket Keeper",
+          "price": 120000,
+          "desc": "Aggressive wicket keeper batsman.",
+          "image": "https://placehold.co/600x600?text=Jos+Buttler",
+          "thumbnail": "https://placehold.co/150x150?text=Buttler",
+          "rating": 4
+        },
+        {
+          "id": 303,
+          "name": "Ben Stokes",
+          "team": "England",
+          "age": 35,
+          "role": "All Rounder",
+          "price": 125000,
+          "desc": "Powerful all round cricket player.",
+          "image": "https://placehold.co/600x600?text=Ben+Stokes",
+          "thumbnail": "https://placehold.co/150x150?text=Stokes",
+          "rating": 5
+        },
+        {
+          "id": 304,
+          "name": "Jofra Archer",
+          "team": "England",
+          "age": 31,
+          "role": "Bowler",
+          "price": 105000,
+          "desc": "Fast bowler with pace and bounce.",
+          "image": "https://placehold.co/600x600?text=Jofra+Archer",
+          "thumbnail": "https://placehold.co/150x150?text=Archer",
+          "rating": 4
+        },
+        {
+          "id": 305,
+          "name": "Harry Brook",
+          "team": "England",
+          "age": 27,
+          "role": "Batsman",
+          "price": 95000,
+          "desc": "Young attacking middle order batsman.",
+          "image": "https://placehold.co/600x600?text=Harry+Brook",
+          "thumbnail": "https://placehold.co/150x150?text=Brook",
+          "rating": 4
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "New Zealand",
+      "players": [
+        {
+          "id": 401,
+          "name": "Kane Williamson",
+          "team": "New Zealand",
+          "age": 36,
+          "role": "Batsman",
+          "price": 110000,
+          "desc": "Calm and technically skilled batsman.",
+          "image": "https://placehold.co/600x600?text=Kane+Williamson",
+          "thumbnail": "https://placehold.co/150x150?text=Williamson",
+          "rating": 5
+        },
+        {
+          "id": 402,
+          "name": "Trent Boult",
+          "team": "New Zealand",
+          "age": 37,
+          "role": "Bowler",
+          "price": 100000,
+          "desc": "Left arm swing bowler.",
+          "image": "https://placehold.co/600x600?text=Trent+Boult",
+          "thumbnail": "https://placehold.co/150x150?text=Boult",
+          "rating": 4
+        },
+        {
+          "id": 403,
+          "name": "Devon Conway",
+          "team": "New Zealand",
+          "age": 35,
+          "role": "Wicket Keeper",
+          "price": 90000,
+          "desc": "Reliable top order wicket keeper batsman.",
+          "image": "https://placehold.co/600x600?text=Devon+Conway",
+          "thumbnail": "https://placehold.co/150x150?text=Conway",
+          "rating": 4
+        },
+        {
+          "id": 404,
+          "name": "Mitchell Santner",
+          "team": "New Zealand",
+          "age": 34,
+          "role": "All Rounder",
+          "price": 95000,
+          "desc": "Left arm spin bowling all rounder.",
+          "image": "https://placehold.co/600x600?text=Mitchell+Santner",
+          "thumbnail": "https://placehold.co/150x150?text=Santner",
+          "rating": 4
+        },
+        {
+          "id": 405,
+          "name": "Daryl Mitchell",
+          "team": "New Zealand",
+          "age": 35,
+          "role": "All Rounder",
+          "price": 98000,
+          "desc": "Middle order batsman and medium pace bowler.",
+          "image": "https://placehold.co/600x600?text=Daryl+Mitchell",
+          "thumbnail": "https://placehold.co/150x150?text=Mitchell",
+          "rating": 5
+        }
+      ]
+    }
+  ]
+}
