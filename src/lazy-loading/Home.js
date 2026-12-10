@@ -8,3 +8,6 @@ const Home = () => {
   );
 };
 export default Home;
+// git add .
+// git commit -m "My changes"
+// git push
