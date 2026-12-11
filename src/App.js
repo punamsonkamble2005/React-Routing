@@ -20,7 +20,7 @@ function App() {
       {/* <ProductTask /> */}
       {/* <Estore /> */}
       {/* <Estore /> */}
-      {/* <PStore /> */}
+      <PStore />
       <LazyLoading />
     </div>
   );

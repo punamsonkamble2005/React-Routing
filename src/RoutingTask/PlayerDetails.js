@@ -31,21 +31,29 @@ const PlayerDetails = () => {
       <p>
         <b>Player ID:</b> {play.id}
       </p>
-
       <p>
         <b>Category:</b> {category.category}
       </p>
-
       <p>
         <b>Category ID:</b> {category.id}
       </p>
-
       <p>
         <b>Team:</b> {play.team}
       </p>
-
       <p>
         <b>Role:</b> {play.role}
+      </p>
+      <p>
+        <b>Age:</b> {play.age}
+      </p>
+      <p>
+        <b>Price:</b> ₹{play.price}
+      </p>
+      <p>
+        <b>Rating:</b> {play.rating} / 5
+      </p>
+      <p>
+        <b>Description:</b> {play.desc}
       </p>
     </>
   );

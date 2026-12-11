@@ -1,11 +1,11 @@
 import React from "react";
-
 import data from "./players.json";
 
 import Stack from "@mui/material/Stack";
 import Button from "@mui/material/Button";
 
 import { NavLink } from "react-router";
+
 const Players = () => {
   return (
     <Stack spacing={2}>
@@ -13,7 +13,6 @@ const Players = () => {
         to="/all"
         style={({ isActive }) => ({
           textDecoration: "none",
-          color: isActive ? "black" : "inherit",
         })}
       >
         <Button variant="contained" fullWidth>
@@ -24,10 +23,9 @@ const Players = () => {
       {data.categories.map((cat) => (
         <NavLink
           key={cat.id}
-          to={`/${cat.id}`}
+          to={`/${cat.category}`}
           style={({ isActive }) => ({
             textDecoration: "none",
-            color: isActive ? "black" : "inherit",
           })}
         >
           <Button variant="contained" fullWidth>
@@ -38,4 +36,5 @@ const Players = () => {
     </Stack>
   );
 };
+
 export default Players;

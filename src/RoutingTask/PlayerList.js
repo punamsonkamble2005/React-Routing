@@ -1,6 +1,6 @@
 import React from "react";
 import Box from "@mui/material/Box";
-import { Link, useSearchParams } from "react-router";
+import { Link, useParams, useSearchParams } from "react-router";
 import data from "./players.json";
 import Card from "@mui/material/Card";
 import Grid from "@mui/material/Grid";
@@ -40,28 +40,30 @@ const Player = ({ id, team, role, name, thumbnail, age }) => {
 };
 
 const PlayerList = () => {
+  const { category } = useParams();
   const [searchParams] = useSearchParams();
 
-  const team = searchParams.get("team");
-  const age = searchParams.get("age");
+  const team = searchParams.getAll("team");
+  const age = searchParams.getAll("age");
 
-  const players = data.categories.flatMap((cat) => cat.players);
+  const selectedCategory = data.categories.find(
+    (cat) => cat.category.toLowerCase() === category?.toLowerCase(),
+  );
+
+  const players = selectedCategory
+    ? selectedCategory.players
+    : data.categories.flatMap((cat) => cat.players);
 
   const filteredPlayers = players.filter((p) => {
-    if (team && age) {
-      return team.includes(p.team) && age.includes(p.age);
-    } else if (team) {
-      return team.includes(p.team);
-    } else if (age) {
-      return age.includes(p.age);
-    } else {
-      return true;
-    }
+    const teamMatch = team.length === 0 || team.includes(p.team);
+    const ageMatch = age.length === 0 || age.includes(String(p.age));
+
+    return teamMatch && ageMatch;
   });
 
   return (
     <>
-      <h2>Player List</h2>
+      <h2>{category || "All Players"}</h2>
 
       <Grid container spacing={2}>
         {filteredPlayers.map((p) => (
