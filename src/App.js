@@ -8,6 +8,8 @@ import ProductTask from "./route-params/ProductTask";
 import Estore from "./RoutingTask/Estore";
 import PStore from "./RoutingTask/PStore";
 import LazyLoading from "./lazy-loading/LazyLoading";
+import RouteSecurity from "./route-security/RouteSecurity";
+import RouteSecurityTask from "./route-security-task/RouteSecurityTask";
 
 // C:\Users\HP\Desktop\WORKSPACE\Reactjs\routing-demo\src\RoutingTask\Estore.js
 function App() {
@@ -20,8 +22,10 @@ function App() {
       {/* <ProductTask /> */}
       {/* <Estore /> */}
       {/* <Estore /> */}
-      <PStore />
-      <LazyLoading />
+      {/* <PStore /> */}
+      {/* <LazyLoading /> */}
+      {/* <RouteSecurity /> */}
+      <RouteSecurityTask />
     </div>
   );
 }
